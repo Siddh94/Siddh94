@@ -69,22 +69,3 @@
 
 ###
 
-<h3 align="left">🧠 Noteworthy Projects</h3>
-
-- 🚨 **Emergency Mental Well-being Platform**  
-  A real-time SOS system built with ReactJS, Spring Boot, and MongoDB.
-
-- 📱 **Android Quiz App**  
-  Feature-rich quiz app built with Java/XML and Firebase Firestore.
-
-- 🛍️ **Product Recommendation System**  
-  AI-powered engine using collaborative filtering with Flask, NumPy, and TensorFlow.
-
-###
-
-<h3 align="left">📜 Certifications</h3>
-
-- Core Java – Internshala  
-- Web Development with HTML, CSS, JavaScript – Coursera  
-- Data Structures and Performance – Coursera
-
