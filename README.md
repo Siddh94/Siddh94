@@ -1,163 +1,65 @@
+<div align="center">
 
-# Hey there 👋, I'm Siddh Yadav
+# Siddh Yadav
+### Software Developer · Applied AI · Voice AI · Backend Engineering
 
-### Software Developer | AI Engineer | Generative AI | Backend Development | Voice AI
+**1.5 years of professional experience | Greater Noida, India | Open to AI Engineer & Software Engineer roles**
 
-I'm a Software Developer from India, passionate about building intelligent applications that solve real-world problems. I specialize in developing backend systems, integrating Large Language Models (LLMs), building Retrieval-Augmented Generation (RAG) pipelines, and creating AI-powered applications.
+[Portfolio](https://www.siddhyadav.live/) · [LinkedIn](https://www.linkedin.com/in/siddh-yadav/) · [Email](mailto:siddhyadav7464@gmail.com)
 
-Currently working at **Qvolv Technologies**, where I develop production-ready backend services, AI-powered workflows, API integrations, and scalable application features.
-
-I enjoy working at the intersection of software engineering and artificial intelligence, transforming complex ideas into practical, reliable, and user-focused products.
-
----
-
-## 👨‍💻 About Me
-
-- 💼 Software Developer at **Qvolv Technologies**.
-- 🤖 Experienced in building AI-powered applications and integrating LLMs into real-world products.
-- 🧠 Working with Generative AI, RAG, Embeddings, Semantic Search, and Vector Databases.
-- 🎙️ Interested in real-time Voice AI, multilingual conversational systems, and speech technologies.
-- ⚙️ Backend development experience with Python, FastAPI, Java, Spring Boot, and REST APIs.
-- 🗄️ Experienced with PostgreSQL, MySQL, MongoDB, SQLite, and Pinecone.
-- ☁️ Familiar with AWS, CI/CD pipelines, application deployment, and cloud infrastructure.
-- 🔍 Interested in AI Agents, intelligent automation, model inference, and scalable AI architectures.
-- 🌱 Continuously learning and exploring new technologies in AI and software engineering.
-- 🤝 Open to collaborating on interesting AI, GenAI, backend, and open-source projects.
-
-## 🚀 What I Build
-
-### Generative AI & LLM Applications
-- LLM API integrations and AI-powered workflows.
-- Retrieval-Augmented Generation (RAG) systems.
-- Embeddings, semantic search, and vector-based retrieval.
-- Context-aware AI assistants and intelligent automation.
-
-### Voice AI & Conversational Systems
-- Real-time multilingual AI voice assistants.
-- Speech-to-Text (STT) and Text-to-Speech (TTS) integrations.
-- LiveKit-based voice communication and SIP integrations.
-- Conversational AI with interruption handling and retrieval-based responses.
-
-### Backend & Full-Stack Engineering
-- Scalable backend services and REST APIs.
-- Multi-tenant application architecture.
-- Database design, optimization, and integrations.
-- Authentication, authorization, and third-party service integrations.
-- Cloud deployment and production debugging.
-
-## 🛠️ Technical Skills
-
-### Programming Languages
-- Python
-- Java
-- JavaScript
-- TypeScript
-- SQL
-
-### AI / Machine Learning
-- Generative AI
-- Large Language Models (LLMs)
-- Retrieval-Augmented Generation (RAG)
-- Prompt Engineering
-- Embeddings
-- Semantic Search
-- Vector Search
-- Natural Language Processing (NLP)
-- Computer Vision
-- Speech AI
-
-### AI Frameworks & Tools
-- Google Gemini
-- Gemini Vision API
-- Sentence Transformers
-- Pinecone
-- Sarvam AI
-- Smallest.ai
-- Silero VAD
-
-### Backend & Frameworks
-- FastAPI
-- Spring Boot
-- REST APIs
-- Object-Oriented Programming
-- MVC Architecture
-
-### Frontend
-- React.js
-- TypeScript
-- HTML5
-- CSS3
-
-### Databases
-- PostgreSQL
-- MySQL
-- MongoDB
-- SQLite
-- Pinecone
-
-### Cloud & DevOps
-- Amazon Web Services (AWS)
-- Amazon Cognito
-- CloudWatch
-- Nginx
-- GitHub Actions
-- CI/CD
-
-### Development Tools
-- Git & GitHub
-- VS Code
-- API Testing
-- Unit & Integration Testing
-- Debugging
-
-## 💡 Featured Projects
-
-### 🎙️ Real-Time Multilingual AI Voice Receptionist
-
-**Technologies:** Python, LiveKit, Gemini, Pinecone, Sarvam AI
-
-- Developed a real-time AI voice assistant for restaurant inquiries and booking workflows.
-- Integrated Speech-to-Text, LLM response generation, and Text-to-Speech services.
-- Implemented RAG using Pinecone for restaurant FAQs, menus, and business information.
-- Worked on interruption handling, voice pipeline optimization, and provider fallback mechanisms.
-
-### 🍽️ Swaad – AI-Powered Restaurant SaaS Platform
-
-**Technologies:** Python, FastAPI, React, Pinecone, Gemini Vision, AWS
-
-- Contributed to a multi-tenant restaurant management platform.
-- Implemented semantic dish recommendation workflows using Sentence Transformers and Pinecone.
-- Integrated Gemini Vision API for automated menu digitization from images.
-- Worked on ordering, inventory management, authentication, payment integrations, and deployment workflows.
-
-### 🛒 Roviraa – Full-Stack E-Commerce Application
-
-**Technologies:** Java, Spring Boot, PostgreSQL, REST APIs
-
-- Built backend functionality for product, cart, and order management.
-- Implemented authentication and role-based authorization.
-- Worked on database queries, indexing, and application performance.
-
-## 🎯 Current Interests
-
-- Building production-ready Generative AI applications.
-- AI Agents and autonomous workflows.
-- Advanced RAG architectures and intelligent retrieval.
-- Real-time Voice AI and conversational systems.
-- Scalable backend engineering and distributed systems.
-- Contributing to useful open-source AI tools and libraries.
-
-## 🤝 Let's Connect
-
-I'm always interested in connecting with developers, AI engineers, founders, and people building interesting technology.
-
-- 💼 LinkedIn: [Connect with me](YOUR_LINKEDIN_URL)
-- 🌐 Portfolio: [Visit my portfolio](YOUR_PORTFOLIO_URL)
-- 💻 GitHub: [Explore my repositories](https://github.com/Siddh94)
-- 📧 Email: siddhyadav7464@gmail.com
+</div>
 
 ---
 
-⭐ If you find my work interesting, feel free to explore my repositories and connect with me!
+## What I build
 
-**Building. Learning. Experimenting. Shipping.** 🚀
+I develop backend services and practical AI applications at Qvolv Technologies. My focus is on integrating LLMs with reliable APIs, retrieval workflows, and real-time multilingual voice experiences.
+
+- **Applied AI:** LLM integration, RAG, embeddings, prompt engineering and conversational workflows.
+- **Voice AI:** LiveKit, SIP telephony, Sarvam AI, speech recognition/synthesis, and interruption handling.
+- **Backend:** Python, FastAPI, Java, Spring Boot, SQL, REST APIs, authentication and API testing.
+- **Full stack:** React, TypeScript, PostgreSQL, MongoDB, SQLite and AWS deployment workflows.
+
+## Featured work
+
+| Project | What to explore |
+| --- | --- |
+| **[AI Voice Receptionist](https://github.com/Siddh94/AI-Voice-Receptionist)** | Multilingual restaurant phone assistant: LiveKit SIP worker, speech providers, Gemini, tenant-aware FAQ retrieval and FastAPI management endpoints. Includes an architecture diagram, local setup and tests. |
+| **[Engineering Portfolio](https://www.siddhyadav.live/)** · [Source](https://github.com/Siddh94/Siddh-s-Protfolio) | Interactive React portfolio with project filters, architecture views and resume. |
+| **[TalentScout — React](https://github.com/Siddh94/TalentScout-AI-Powered-Hiring-Assistant)** | Interactive candidate-intake and technical-question UI prototype with React and TypeScript. |
+| **[TalentScout — Python](https://github.com/Siddh94/TalentScout---AI-Powered-Hiring-Assistant)** | CLI and Streamlit candidate-screening prototype, skill-based question templates and structured summaries. |
+| **[Pokémon Explorer](https://github.com/Siddh94/Pokemon-app)** | React Native / Expo mobile app exploring the PokéAPI, navigation, search and locally saved favorites. |
+
+### Flagship system: AI Voice Receptionist
+
+```mermaid
+flowchart LR
+    A["Phone call / SIP"] --> B["LiveKit voice worker"]
+    B --> C["Speech-to-text"]
+    C --> D["Conversation brain / Gemini"]
+    E["Tenant FAQ database"] --> D
+    D --> F["Text-to-speech"]
+    F --> B
+    G["FastAPI management API"] --> E
+```
+
+The public implementation currently retrieves FAQs using tenant-scoped database keyword search; Pinecone client setup is scaffolded. See the repository for how to run it and the remaining improvements.
+
+## Stack
+
+| Area | Tools |
+| --- | --- |
+| Languages | Python · Java · JavaScript · TypeScript · SQL |
+| AI & speech | Gemini · LangChain · LiveKit · Sarvam AI · SentenceTransformers · Pinecone |
+| Backend | FastAPI · Spring Boot · REST APIs · SQLAlchemy |
+| Frontend | React · Next.js · Tailwind CSS · React Native |
+| Data & cloud | PostgreSQL · MySQL · MongoDB · SQLite · AWS · GitHub Actions |
+| Engineering | Git · API testing · Unit testing · CI/CD · Documentation |
+
+## Education and opportunities
+
+**B.E. Computer Science & Engineering**, Chandigarh University (2021–2025).
+
+I'm looking for applied AI, GenAI, voice AI and backend/software engineering opportunities in India, including remote and hybrid teams. I’m happy to discuss architecture, explain the trade-offs in my projects, or walk through a working demo.
+
+[Visit my portfolio and resume →](https://www.siddhyadav.live/)
