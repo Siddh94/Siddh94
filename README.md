@@ -5,7 +5,7 @@
 
 **1.5 years of professional experience | Greater Noida, India | Open to AI Engineer & Software Engineer roles**
 
-[Portfolio](https://www.siddhyadav.live/) · [LinkedIn](https://www.linkedin.com/in/siddh-yadav/) · [Email](mailto:siddhyadav7464@gmail.com)
+[Portfolio](https://siddh-yadav.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/siddh-yadav/) · [Email](mailto:siddhyadav7464@gmail.com)
 
 </div>
 
@@ -25,7 +25,7 @@ I develop backend services and practical AI applications at Qvolv Technologies. 
 | Project | What to explore |
 | --- | --- |
 | **[AI Voice Receptionist](https://github.com/Siddh94/AI-Voice-Receptionist)** | Multilingual restaurant phone assistant: LiveKit SIP worker, speech providers, Gemini, tenant-aware FAQ retrieval and FastAPI management endpoints. Includes an architecture diagram, local setup and tests. |
-| **[Engineering Portfolio](https://www.siddhyadav.live/)** · [Source](https://github.com/Siddh94/Siddh-s-Protfolio) | Interactive React portfolio with project filters, architecture views and resume. |
+| **[Engineering Portfolio](https://siddh-yadav.vercel.app/)** · [Source](https://github.com/Siddh94/Siddh-s-Protfolio) | Interactive React portfolio with project filters, architecture views and resume. |
 | **[TalentScout — React](https://github.com/Siddh94/TalentScout-AI-Powered-Hiring-Assistant)** | Interactive candidate-intake and technical-question UI prototype with React and TypeScript. |
 | **[TalentScout — Python](https://github.com/Siddh94/TalentScout---AI-Powered-Hiring-Assistant)** | CLI and Streamlit candidate-screening prototype, skill-based question templates and structured summaries. |
 | **[Pokémon Explorer](https://github.com/Siddh94/Pokemon-app)** | React Native / Expo mobile app exploring the PokéAPI, navigation, search and locally saved favorites. |
@@ -62,4 +62,4 @@ The public implementation currently retrieves FAQs using tenant-scoped database 
 
 I'm looking for applied AI, GenAI, voice AI and backend/software engineering opportunities in India, including remote and hybrid teams. I’m happy to discuss architecture, explain the trade-offs in my projects, or walk through a working demo.
 
-[Visit my portfolio and resume →](https://www.siddhyadav.live/)
+[Visit my portfolio and resume →](https://siddh-yadav.vercel.app/)
